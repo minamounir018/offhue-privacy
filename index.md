@@ -43,4 +43,4 @@ If this policy changes, the new version appears on this page with a new date.
 
 ## Contact
 
-Questions about this policy: <>
+Questions about this policy: <mina.mounir.sabry@gmail.com>
